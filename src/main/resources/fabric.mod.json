@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "seedxray",
+  "version": "1.0.0",
+  "name": "Seed X-Ray",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.seedxray.SeedXray"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
