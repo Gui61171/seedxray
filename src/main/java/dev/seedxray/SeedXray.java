@@ -51,7 +51,7 @@ public class SeedXray implements ClientModInitializer {
                 })))
                 .then(literal("on").executes(c -> { enabled = true; return say(c.getSource(), "Ligado"); }))
                 .then(literal("off").executes(c -> { enabled = false; return say(c.getSource(), "Desligado"); }))
-                .then(literal("raio").then(argument("chunks", IntegerArgumentType.integer(1, 8)).executes(c -> {
+                .then(literal("raio").then(argument("chunks", IntegerArgumentType.integer(1, 32)).executes(c -> {
                     radius = IntegerArgumentType.getInteger(c, "chunks");
                     return say(c.getSource(), "Raio: " + radius + " chunks");
                 })))
